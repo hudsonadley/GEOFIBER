@@ -1,0 +1,6 @@
+{
+  "name": "GEOFIBER FGR",
+  "description": "Plataforma de documentação óptica, georreferenciamento de infraestrutura externa e engenharia de rede.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
